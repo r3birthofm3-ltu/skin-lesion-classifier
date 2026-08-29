@@ -1,0 +1,14 @@
+torch>=2.0
+torchvision>=0.15
+torchmetrics
+numpy
+pandas
+seaborn
+scikit-learn
+wandb
+matplotlib
+tqdm.notebook
+collections
+PIL
+
+

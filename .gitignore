@@ -1,0 +1,25 @@
+# data
+data/*
+!data/README.md
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# notebooks
+.ipynb_checkpoints/
+
+# experiment tracking
+wandb/
+
+# model artifacts
+*.pt
+*.pth
+checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
